@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TravelGit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>TravelGit</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Explore the World</h1>
+  <p>Find beaches, temples, and countries instantly</p>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search destinations..." onkeyup="showSuggestions()">
+    <div id="suggestions"></div>
+  </div>
+
+  <button onclick="search()">Search</button>
+</section>
+
+<!-- RESULTS -->
+<div id="results"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
